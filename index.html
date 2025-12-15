@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Monitoria – Funções Especiais</title>
+
+  <style>
+    :root {
+      --blue-dark: #0a2540;
+      --blue-main: #1e6fe3;
+      --blue-light: #e6f0ff;
+      --white: #ffffff;
+      --gray: #6b7280;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, var(--blue-light), var(--white));
+      color: var(--blue-dark);
+      line-height: 1.6;
+    }
+
+    /* HERO */
+    header {
+      min-height: 100vh;
+      background: linear-gradient(135deg, var(--blue-main), var(--blue-dark));
+      color: var(--white);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 20px;
+    }
+
+    header p {
+      max-width: 720px;
+      font-size: 1.2rem;
+      opacity: 0.95;
+    }
+
+    header a {
+      display: inline-block;
+      margin-top: 35px;
+      padding: 16px 34px;
+      background: var(--white);
+      color: var(--blue-dark);
+      border-radius: 12px;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    section {
+      max-width: 1100px;
+      margin: 100px auto;
+      padding: 0 20px;
+    }
+
+    .section-title {
+      font-size: 2.2rem;
+      margin-bottom: 25px;
+      color: var(--blue-main);
+      text-align: center;
+    }
+
+    .subtitle {
+      text-align: center;
+      color: var(--gray);
+      margin-bottom: 50px;
+      font-size: 1.05rem;
+    }
+
+    /* CARDS */
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background: var(--white);
+      padding: 30px;
+      border-radius: 18px;
+      box-shadow: 0 15px 30px rgba(0,0,0,0.08);
+    }
+
+    .card h3 {
+      margin-bottom: 12px;
+    }
+
+    .card p {
+      color: var(--gray);
+      font-size: 0.95rem;
+    }
+
+    /* FLOW */
+    .flow {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .flow-step {
+      flex: 1;
+      min-width: 200px;
+      background: linear-gradient(135deg, var(--blue-main), var(--blue-dark));
+      color: var(--white);
+      padding: 25px;
+      border-radius: 16px;
+      text-align: center;
+    }
+
+    .flow-step strong {
+      display: block;
+      font-size: 1.15rem;
+      margin-bottom: 10px;
+    }
+
+    /* FEATURE */
+    .feature {
+      background: var(--white);
+      border-radius: 22px;
+      padding: 50px 40px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+      text-align: center;
+    }
+
+    .feature p {
+      max-width: 800px;
+      margin: 0 auto 30px;
+      color: var(--gray);
+    }
+
+    .feature a {
+      display: inline-block;
+      padding: 16px 32px;
+      background: var(--blue-main);
+      color: var(--white);
+      text-decoration: none;
+      border-radius: 12px;
+      font-weight: 600;
+    }
+
+    footer {
+      background: var(--blue-dark);
+      color: var(--white);
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    footer p {
+      opacity: 0.8;
+      font-size: 0.9rem;
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- HERO -->
+  <header>
+    <div>
+      <h1>Monitoria de Funções Especiais</h1>
+      <p>
+        Uma monitoria orientada por diagnóstico, construção conceitual e aplicação em engenharia.
+        Aqui o foco não é decorar fórmulas, mas entender por que essas funções surgem e como usá-las.
+      </p>
+      <a href="#material">Acessar Material</a>
+    </div>
+  </header>
+
+  <!-- OBJETIVOS -->
+  <section>
+    <h2 class="section-title">Por que esta monitoria é diferente?</h2>
+    <p class="subtitle">Um método estruturado para aprender funções especiais com significado físico e matemático</p>
+
+    <div class="card-grid">
+      <div class="card">
+        <h3>Diagnóstico Inicial</h3>
+        <p>A monitoria começa avaliando o que você já sabe, orientando o caminho da aula.</p>
+      </div>
+      <div class="card">
+        <h3>Conexão com Fenômenos</h3>
+        <p>As funções surgem a partir de ondas, sinais, vibrações e problemas reais.</p>
+      </div>
+      <div class="card">
+        <h3>Construção Conceitual</h3>
+        <p>O foco está em compreender a estrutura das soluções, não apenas os cálculos.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FLUXO -->
+  <section>
+    <h2 class="section-title">Fluxo da Monitoria</h2>
+    <p class="subtitle">Cada encontro segue uma sequência lógica e previsível</p>
+
+    <div class="flow">
+      <div class="flow-step"><strong>PoC</strong>Diagnóstico conceitual inicial</div>
+      <div class="flow-step"><strong>Desafio</strong>Problema que motiva a ferramenta</div>
+      <div class="flow-step"><strong>Construção</strong>Significado físico e matemático</div>
+      <div class="flow-step"><strong>Aplicação</strong>Exercícios e exemplos</div>
+      <div class="flow-step"><strong>Validação</strong>Consolidação do aprendizado</div>
+    </div>
+  </section>
+
+  <!-- DEVOLUTIVA -->
+  <section>
+    <h2 class="section-title">Acompanhamento da Aprendizagem</h2>
+    <p class="subtitle">Você acompanha sua própria evolução</p>
+
+    <div class="card-grid">
+      <div class="card">
+        <h3>Radar de Competências</h3>
+        <p>Cada aluno recebe uma visualização gráfica das competências desenvolvidas.</p>
+      </div>
+      <div class="card">
+        <h3>Feedback Formativo</h3>
+        <p>O diagnóstico não é avaliativo, mas serve para orientar estudo e monitoria.</p>
+      </div>
+      <div class="card">
+        <h3>Transparência</h3>
+        <p>O processo de aprendizagem é claro, mensurável e acompanhado.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- MATERIAL -->
+  <section id="material">
+    <h2 class="section-title">Material da Aula</h2>
+    <p class="subtitle">Todo o conteúdo disponível para consulta e download</p>
+
+    <div class="feature">
+      <p>
+        Slides, PDFs e materiais complementares utilizados nas monitorias
+        ficam disponíveis nesta página para acesso contínuo.
+      </p>
+      <a href="pdf/Aula_Funcoes_Especiais.pdf" download>Baixar PDF da Aula</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>Monitoria de Funções Especiais · Engenharia · 2025</p>
+  </footer>
+
+</body>
+</html>
